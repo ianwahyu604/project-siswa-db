@@ -1,0 +1,96 @@
+body {
+  background-color: #f7dc4f;
+  margin: 0;
+  min-height: 100vh;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+body.blue-theme {
+  background-color: #9ad0f5;
+}
+nav {
+  position: absolute;
+  top: 20px;
+  display: flex;
+  gap: 24px;
+  background-color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+nav a {
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #333;
+  text-decoration: underline;
+}
+nav a.active {
+  color: white;
+  background-color: black;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+nav a.active:hover {
+  color: white;
+  text-decoration: none;
+}
+a {
+  text-decoration: none;
+}
+.container {
+  text-align: center;
+  padding: 24px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 8px;
+  font-size: 48px;
+  letter-spacing: 2px;
+}
+p {
+  margin-top: 0;
+  margin-bottom: 24px;
+  color: #333;
+}
+.btn,
+#changeColor {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover,
+#changeColor:hover {
+  background-color: #333;
+}
+.btn:active,
+#changeColor:active {
+  transform: scale(0.95);
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 36px;
+  }
+
+  nav {
+    top: 12px;
+    gap: 12px;
+    padding: 10px 16px;
+  }
+  .container {
+    padding: 16px;
+  }
+  p {
+    font-size: 14px;
+  }
+}

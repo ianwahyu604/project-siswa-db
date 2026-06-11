@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid Card</title>
+    <style>
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(24px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      body {
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        min-height: 100vh;
+        margin: 0;
+        background-color: #eef6f5;
+        font-family: sans-serif;
+      }
+      .hero-title,
+      .hero-text,
+      .card {
+        opacity: 0;
+        animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .card-container{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-top: 32px;
+      }
+      .hero-title {
+        animation-delay: 0s;
+      }
+      .hero-text {
+        animation-delay: 0.2s;
+      }
+      .card-one {
+        animation-delay: 0.4s;
+      }
+      .card-two {
+        animation-delay: 0.6s;
+      }
+      .card-three {
+        animation-delay: 0.8s;
+      }
+      .card {
+        border-radius: 16px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        width: 260px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+        transition: 0.3s;
+        background-color: white;
+      }
+      .card:hover{
+        transform: translateY(-6px);
+        box-shadow: 0 18px 40px rgba(0, 128, 128, 0.25);
+
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <h1 class="hero-title">Build Better UI</h1>
+      <p class="hero-text">
+        Belajar membuat landing page yang rapi, halus, dan terasa niat.
+      </p>
+      <div class="card-container">
+        <div class="card card-one">
+          <h3>Design</h3>
+          <p>Layout bersih dengan spacing yang konsisten.</p>
+        </div>
+
+        <div class="card card-two"> 
+          <h3>Animation</h3>
+          <p>Motion halus menggunakan fade-up bertahap.</p>
+        </div>
+
+        <div class="card card-three"> 
+          <h3>Interaction</h3>
+          <p>Hover card naik sedikit dengan shadow lembut.</p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

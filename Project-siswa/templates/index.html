@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Siswa</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Aplikasi Nilai Siswa by Ian</h1>
+
+    <!-- Form input -->
+    <form action="/tambah" method="POST">
+        <input type="text" name="nama" placeholder="Nama siswa">
+        <input type="number" name="nilai" placeholder="Nilai">
+        <button type="submit">Tambah</button>
+    </form>
+
+    <button><a href="/grafik">Lihat Grafik</a></button>
+
+    <!-- Tabel data -->
+    <table>
+        <tr>
+            <th>Nama</th>
+            <th>Nilai</th>
+        </tr>
+        {% for s in siswa %}
+        <tr>
+            <td>{{ s.nama }}</td>
+            <td>{{ s.nilai }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</body>
+</html>
